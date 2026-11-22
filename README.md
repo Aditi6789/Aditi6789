@@ -6,7 +6,7 @@
 ---
 
 ### 🚀 About Me
-- 🎓 CSE Student - Placement Prep 2026
+- 🎓 CSE Student - Placement Prep 2027
 - 💻 Daily DSA in Java - 33+ Problems Solved
 - 🌱 Learning: Advanced DSA + JDBC + System Design Basics
 - 📍 From Sagar, Madhya Pradesh, India
