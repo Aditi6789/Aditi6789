@@ -80,26 +80,16 @@ Face recognition based attendance system to automate attendance.
 E-commerce website for handmade crafts, supporting local artisans.
 - **Tech:** Django, Python, HTML, CSS, JavaScript | ⭐ 1 Star
 
-### 4. Kavastra Backend — Multi-Tenant SaaS Backend
-Production-style backend with tenant-isolated auth, RBAC & JWT security.
-- **Tech:** Java, Spring Boot, Spring Security, PostgreSQL, JWT
-
-### 5. Java Programming Practice
+### 4. Java Programming Practice
 Daily Java DSA practice — Arrays, Strings, Recursion, Sorting, Patterns.
 - **Tech:** Java
-
-### 6. Python Programming Practices
-Daily Python practice — From Basics to File Handling and Projects.
-- **Tech:** Python | Day 22 / 30 Completed
-
----
 
 ## 🏆 Achievements
 
 - ✅ 110+ DSA Problems Solved
 - ✅ 202+ Contributions on GitHub
 - ✅ 21 Days Coding Streak (Longest: Nov 28 - Dec 18)
-- ✅ 5+ Real-World Projects Built
+- ✅ 3+ Real-World Projects Built
 - ✅ Daily LeetCode & GFG Practice
 
 ---
