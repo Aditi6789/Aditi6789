@@ -11,10 +11,6 @@
 [GeeksforGeeks](https://www.geeksforgeeks.org/profile/aditi2806) •
 [GitHub](https://github.com/Aditi6789)
 
-![Profile views](https://komarev.com/ghpvc/?username=Aditi6789&color=blue&style=flat)
-
-</div>
-
 ---
 
 ## 🚀 About Me
@@ -76,9 +72,6 @@ Full-stack career guidance platform for students with personalized roadmaps.
 Face recognition based attendance system to automate attendance.
 - **Tech:** Python, OpenCV, Django, MySQL | ⭐ 2 Stars
 
-### 3. GharCrafts
-E-commerce website for handmade crafts, supporting local artisans.
-- **Tech:** Django, Python, HTML, CSS, JavaScript | ⭐ 1 Star
 
 ### 4. Java Programming Practice
 Daily Java DSA practice — Arrays, Strings, Recursion, Sorting, Patterns.
