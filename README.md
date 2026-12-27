@@ -7,18 +7,14 @@
 > Building real-world projects. Solving DSA daily. Shipping consistently.
 
 [LinkedIn](https://www.linkedin.com/in/aditi-jain-ba57b7444) •
-[LeetCode](https://leetcode.com/u/AditiJainDev) •
 [GeeksforGeeks](https://www.geeksforgeeks.org/profile/aditi2806) •
 [GitHub](https://github.com/Aditi6789)
-
----
 
 ## 🚀 About Me
 
 - 🎓 **B.Tech CSE** — 7th Semester | Sagar, Madhya Pradesh
 - 💻 **Daily DSA in Java** — 110+ Problems Solved (LeetCode + GFG + Practice)
 - 🌱 **Currently Learning:** Java, Python, Django, Spring Boot
-- 🛠️ **Building Real-World Projects** with Full Stack Development
 - 💡 **Passionate about:** Problem Solving, Web Development & AI
 - 🎯 **Goal:** Software Developer @ Top Tech Company
 
