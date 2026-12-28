@@ -20,6 +20,8 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
@@ -28,14 +30,16 @@
 ## 📊 GitHub Stats
 
 ![Aditi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aditi6789&show_icons=true&theme=radical&hide_border=true&count_private=true)
+
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aditi6789&layout=compact&theme=radical&hide_border=true)
+
 ![GitHub Streak](https://streak-stats.demolab.com?user=Aditi6789&theme=radical&hide_border=true)
 
 ---
 
 ## 🏆 Achievements
-- ✅ **224+ Contributions** on GitHub
-- 🔥 **30 Days Coding Streak** (Longest: Nov 28 - Dec 27)
+- ✅ **228+ Contributions** on GitHub
+- 🔥 **31 Days Coding Streak** (Longest: Nov 28 - Dec 28)
 - 🧩 **130+ DSA Problems Solved** on LeetCode
 - ☕ **14 Repositories** - Java, Python, Full Stack Projects
 
