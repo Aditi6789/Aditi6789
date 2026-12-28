@@ -29,11 +29,22 @@
 
 ## 📊 GitHub Stats
 
-![Aditi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aditi6789&show_icons=true&theme=radical&hide_border=true&count_private=true)
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Aditi6789&theme=radical" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aditi6789&layout=compact&theme=radical&hide_border=true)
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Aditi6789&theme=radical" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Aditi6789&theme=radical" />
+</p>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Aditi6789&theme=radical&hide_border=true)
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Aditi6789&theme=radical&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aditi6789&theme=github-dark&hide_border=true&area=true" />
+</p>
 
 ---
 
