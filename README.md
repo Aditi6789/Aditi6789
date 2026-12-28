@@ -75,9 +75,9 @@ Daily Java DSA practice — Arrays, Strings, Recursion, Sorting, Patterns.
 
 ## 🏆 Achievements
 
-- ✅ 110+ DSA Problems Solved
-- ✅ 202+ Contributions on GitHub
-- ✅ 21 Days Coding Streak (Longest: Nov 28 - Dec 18)
+- ✅ 130+ DSA Problems Solved
+- ✅ 224+ Contributions on GitHub
+- ✅ 30 Days Coding Streak (Longest: Nov 28 - Dec 18)
 - ✅ 3+ Real-World Projects Built
 - ✅ Daily LeetCode & GFG Practice
 
