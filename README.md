@@ -48,12 +48,14 @@
 
 ---
 
-## 🏆 Achievements
-- ✅ **228+ Contributions** on GitHub
-- 🔥 **31 Days Coding Streak** (Longest: Nov 28 - Dec 28)
-- 🧩 **130+ DSA Problems Solved** on LeetCode
-- ☕ **14 Repositories** - Java, Python, Full Stack Projects
+🏆 Achievements
 
+- 🟩 232+ Contributions on GitHub
+- 🔥 33 Days Coding Streak (Longest: Nov 28 - Dec 30)
+- 💻 57+ DSA Problems Solved on LeetCode
+- 🏅 LeetCode 50 Days Badge + Dec 2026 DCC Badge
+- 📁 14 Repositories - Java, Python, Full Stack Projects
+  
 ---
 
 ## 💼 Featured Projects
